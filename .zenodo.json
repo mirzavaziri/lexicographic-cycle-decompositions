@@ -1,0 +1,12 @@
+{
+  "title": "Edge-by-edge checks of explicit cycle decompositions of graph products",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Python code (standard library only) that builds explicit cycle decompositions of lexicographic products G[H], with G Hamilton-decomposable, and checks every piece and every edge: translation layers of blown-up cycles, the absorption of the copies of each cycle of H into one cycle (mr + s + eps cycles), layered absorptions from complete mappings of abelian groups for every order m >= 5 with m not 2 mod 4 up to 32, and the resulting mr + s decompositions. It also checks the parity obstruction for layered absorptions by exhaustive search in small cases, the stored decompositions used by the CycLess game, and runs bounded searches for the three-Latin-squares conjecture.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["cycle decompositions", "Hajos conjecture", "lexicographic product", "Hamilton decompositions", "complete mappings", "Latin squares"]
+}

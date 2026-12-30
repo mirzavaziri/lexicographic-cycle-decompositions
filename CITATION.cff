@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Edge-by-edge checks of explicit cycle decompositions of graph products"
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "University of Torbat-e Jam"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/mirzavaziri/lexicographic-cycle-decompositions"
+keywords:
+  - cycle decompositions
+  - Hajos conjecture
+  - lexicographic product
+  - complete mappings
+  - Latin squares
