@@ -1,5 +1,7 @@
 # Edge-by-edge checks of explicit cycle decompositions of graph products
 
+Archived version: [doi:10.5281/zenodo.25810735](https://doi.org/10.5281/zenodo.25810735).
+
 Hajos' conjecture says that every Eulerian graph on `n` vertices splits into at most `floor((n-1)/2)` edge-disjoint
 cycles. In the lexicographic product `G[H]` every vertex of `G` is replaced by a copy of `H` and every edge of `G`
 by a complete bipartite graph between two copies. For `G` with a Hamilton decomposition into `r` cycles and an
